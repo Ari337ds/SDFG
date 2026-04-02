@@ -1,0 +1,88 @@
+﻿<Page x:Class="SDFG.Pages.AddEditProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SDFG.Pages"
+      mc:Ignorable="d" 
+          d:DesignHeight="450" d:DesignWidth="800"
+      Title="Добавление/Редактирование товара">
+
+    <Grid>
+
+        <StackPanel  Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <!-- Категория продукции -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBlock Text="Категория:"></TextBlock>
+                    <ComboBox Name="ComboCategory">
+                        <ComboBoxItem Content="Женская обувь"></ComboBoxItem>
+                        <ComboBoxItem Content="Мужская обувь"></ComboBoxItem>
+                    </ComboBox>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBlock  Text="Артикул:"/>
+                    <TextBox  Name="TBArt"></TextBox>
+
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <!-- Название продукции -->
+                    <TextBlock  Text="Название продукции:"/>
+                    <TextBox Name="TextBoxName"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" >
+                    <!-- Описание продукции -->
+                    <TextBlock Text="Описание:" TextWrapping="Wrap"/>
+                    <TextBox Name="TextBoxDesc"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" >
+                    <!-- Производитель продукции -->
+                    <TextBlock Text="Производитель:"/>
+                    <ComboBox x:Name="ComboSuplier" >
+                        <ComboBoxItem Content="Ливада"></ComboBoxItem>
+                        <ComboBoxItem Content="Криспи"></ComboBoxItem>
+                    </ComboBox>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" >
+                    <!-- Поставщик продукции -->
+                    <TextBlock Text="Поставщик:"/>
+                    <TextBox Name="TextBoxManufacture"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <!-- Цена продукции -->
+                    <TextBlock Text="Цена:"/>
+                    <TextBox Name="TextBoxPrice"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <!-- единица измерения -->
+                    <TextBlock Text="Ед.измерения:"/>
+                    <ComboBox Name="ComboUnit" >
+                        <ComboBoxItem  Content="шт"/>
+                    </ComboBox>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <!-- Количество на складе -->
+                    <TextBlock Text="Количество на складе:"/>
+                    <TextBox Name="TextBoxCount"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <!-- Скидка -->
+                    <TextBlock Text="Скидка:"/>
+                    <TextBox Name="TextBoxDiscount" />
+                </StackPanel>
+                <StackPanel Grid.Column="1" VerticalAlignment="Top">
+
+                    <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Margin="10,10,10,0">
+                        <!-- Разметка для  кнопок -->
+                        <Button x:Name="BtnFoto" Content="Выбрать фото" Click="BtnFoto_Click"/>
+                        <Button x:Name="BtnSave" Content="Сохранить"  Click="BtnSave_Click"  />
+                    </StackPanel>
+                </StackPanel>
+
+            </StackPanel>
+        </StackPanel>
+
+    </Grid>
+
+
+</Page>
